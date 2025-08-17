@@ -1,0 +1,723 @@
+/* =========================
+   Global Reset & Body
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: "Nunito", sans-serif;
+  background-image: url(picture/seamless_background_vertical_mirror.jpg);
+  background-repeat: repeat-y;
+  background-size: 100% auto;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* =========================
+   Custom Layout Wrappers
+========================= */
+.Group1,
+.Group2 {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 50px;
+}
+
+.divh1 {
+  font-family: "Libertinus Sans", sans-serif;
+  margin-top: 100px;
+  text-align: center;
+  padding: 30px;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #243119;
+  text-shadow: 2px 2px 8px rgba(36, 49, 25, 0.3);
+  background: linear-gradient(to bottom, #ffffff, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* =========================
+   Navigation
+========================= */
+.navbar{
+    font-family: "Nunito", sans-serif;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+}
+
+.navtext{
+    list-style: none;
+    justify-content: space-between;
+    display: flex;
+    margin: 10px auto;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 12px;
+    max-width: 1000px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+  border-radius: 20px;
+
+}
+
+nav a:hover {
+  color: #ffffff;
+  background: linear-gradient(to right, #243119, #629460, #243119);
+  text-shadow: 2px 2px 8px rgba(98, 148, 96, 0.2);
+  border-bottom: 2px solid #243119;
+
+}
+
+/* =========================
+   Profile & Contact
+========================= */
+.profile-picture {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+  padding: 5px;
+  transition: transform 0.3s ease;
+}
+
+.pic:hover {
+  width: 60px;
+  height: 60px;
+}
+
+.Contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.con {
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-family: "Nunito", sans-serif;
+  color: #243119;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  
+  position: relative;
+  margin-left: 10px;
+}
+
+.con:hover {
+  background: linear-gradient(to right, #243119, #629460, #243119);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  border-bottom: 1px solid #c9f2c7;
+  padding: 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+/* =========================
+   Introduction Section
+========================= */
+.introduction {
+  font-family: "Nunito", sans-serif;
+  text-align: left;
+  padding: 50px;
+  color: #243119;
+  font-size: 16px;
+  min-height: 600px;
+  height: auto;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex: 1;
+  position: relative;
+}
+
+.H1introduction {
+  padding: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 4px 4px 12px rgba(36, 49, 25, 0.3);
+}
+
+.picture {
+  text-align: center;
+}
+
+.personal-information {
+  margin: 40px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #243119;
+  padding: 10px 0;
+  font-family: "Nunito", sans-serif;
+}
+
+/* =========================
+   Hobby & Skill Section
+========================= */
+.hobbyandskill {
+  padding: 30px;
+  color: #243119;
+  font-size: 16px;
+   min-height: 600px;
+  height: auto;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex: 1;
+}
+
+.pinhobby,
+.pSkills{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #243119;
+    font-weight: normal;
+}
+
+
+
+.pinhobby::after,
+.pSkills::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #243119;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  -webkit-mask-image: radial-gradient(circle, #fff 80%, transparent 100%);
+  mask-image: radial-gradient(circle, #fff 80%, transparent 100%);
+}
+
+.HobbyH1,
+.SkillsH1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #243119;
+}
+
+.hobby-list {
+  list-style-type: none;
+  padding-bottom: 50px;
+}
+
+.tag {
+  display: inline-block;
+  color: #243119;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.tag:hover {
+  background: linear-gradient(to right, #243119, #629460, #243119);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 2px 2px 8px rgba(98, 148, 96, 0.2);
+  transition: all 0.5s;
+  border-bottom: #c9f2c7 1px solid;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.skills-section {
+  max-width: 700px;
+  width: 100%;
+  font-weight: bold;
+  color: #243119;
+  text-shadow: 4px 4px 12px rgba(36, 49, 25, 0.3);
+  margin: 0 auto;
+}
+
+.skills-section h2 {
+  text-align: right;
+  border-bottom: 4px double #243119;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+  margin-top: 50px;
+}
+
+.skill { margin-bottom: 50px; }
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 4px;
+  background-color: #f0f0f0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.skill-level {
+  height: 4px;
+  background-color: #243119;
+  border-radius: 2px;
+}
+
+.skill2column { 
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+ 
+}
+.skill2column1,
+.skill2column2 { 
+    flex: 1 1 0; 
+    min-width: 0;
+    margin-top: 20px; 
+}
+
+
+/* =========================
+   Experience Section
+========================= */
+.Experience {
+  padding: 50px;
+  color: #243119;
+  font-size: 16px;
+   min-height: 600px;
+  height: auto;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex: 142px;
+}
+.pExperience::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #243119;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  -webkit-mask-image: radial-gradient(circle, #fff 80%, transparent 100%);
+  mask-image: radial-gradient(circle, #fff 80%, transparent 100%);
+}
+
+.H2Experience {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #243119;
+}
+
+.experiencebox1{
+    margin-bottom: 75px;
+}
+
+.experience-date {
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0 10px;
+}
+
+.psmallExperience{
+    margin-top: 40px;
+    font-size: 16px;
+}
+/* =========================
+   Education Section
+========================= */
+.Education {
+  padding: 50px;
+  color: #243119;
+  font-size: 16px;
+   min-height: 600px;
+  height: auto;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex: 1;
+}
+
+.EducationH1::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #243119;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  -webkit-mask-image: radial-gradient(circle, #fff 80%, transparent 100%);
+  mask-image: radial-gradient(circle, #fff 80%, transparent 100%);
+}
+
+.educationstart {
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0 10px;
+  text-align: center;
+}
+
+.Education h2 {
+  margin: 10px 0;
+}
+
+.H2text1, .H2text2 {
+  font-size: 16px;
+  color: #243119;
+  display: inline-block;
+  transition: all 0.3s ease;
+  right: 50px;
+  text-decoration: none;
+}
+
+.educationbox1{
+    margin-bottom: 75px;
+}
+
+.educationbox2{
+    margin-top: 50px;
+}
+
+.H2text1:hover { font-size: 20px; }
+.H2text2:hover { font-size: 20px; }
+
+/* =========================
+   Portfolio Section
+========================= */
+.PortfolioH1 {
+  position: relative;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-family: "Nunito", sans-serif;
+  color: #243119;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+}
+
+.Portfolio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.card img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10%;
+}
+
+/* =========================
+   Floating Text
+========================= */
+.FortyNinety {
+  position: fixed;
+  top: 400px;   
+  left: 700px;  
+  right: -700px;     
+  font-size: 7rem;
+  font-weight: bold;
+  font-family: "Libertinus Sans", sans-serif;
+  transform: rotate(45deg);
+  background: linear-gradient(to bottom, #c9f2c7, #c9f2c7, #ffffff, #8b7171);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 4px 4px 12px rgba(36, 49, 25, 0.3);
+  pointer-events: none;
+
+}
+
+#introduction{scroll-margin-top: 200px;}
+#Portfolio{scroll-margin-top: 250px;}
+#Education{scroll-margin-top: 270px;}
+#Experience{scroll-margin-top: 270px;}
+#skillshobby{scroll-margin-top: 300px;}
+
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  
+  /* --- Global Reset --- */
+  * {
+    box-sizing: border-box ;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+    background-attachment: scroll !important;
+ 
+  }
+
+  /* --- Introduction & Group Sections --- */
+  .Group1,
+  .Group2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  /* --- Profile Picture --- */
+  .picture {
+    position: static;
+    text-align: center;
+    top: 0;
+    margin-bottom: 20px;
+  }
+
+  .profile-picture {
+    width: 150px;
+    height: 150px;
+  }
+  
+
+  /* --- Main Sections --- */
+  .introduction,
+  .skillshobby,
+  .experiences,
+  .education {
+    width: 90%;
+    max-width: 100%;
+    height: auto;
+    padding: 30px;
+  }
+
+  /* --- Section Headings --- */
+  .H1introduction,
+  .SkillsH1,
+  .HobbyH1 {
+    width: 100%;
+    text-align: center;
+    font-size: 26px;
+  }
+
+  /* --- Info Rows --- */
+  .info-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  /* --- Navigation --- */
+  nav ul {
+    gap: 10px;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+
+  /* --- Portfolio --- */
+  .card img {
+    width: 700px;
+    height: 400px;
+  }
+
+  .Portfolio img{
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    object-fit: contain;
+  }
+  
+
+
+  /* --- Contact Section --- */
+  .con {
+    position: static;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  /* --- Header --- */
+  .divh1 {
+    margin-top: 200px;
+    font-size: 2rem;
+  }
+  
+  #introduction{scroll-margin-top: 260px;}
+  #Portfolio{scroll-margin-top: 250px;}
+  #Education{scroll-margin-top: 270px;}
+  #Experience{scroll-margin-top: 270px;}
+  #skillshobby{scroll-margin-top: 300px;}
+}
+
+
+/* =========================
+   Mobile Layout (max-width: 767px)
+========================= */
+@media (max-width: 767px) {
+
+  /* --- Global Reset --- */
+  html,
+  body {
+    overflow-x: hidden; 
+    background-attachment: scroll !important;
+  }
+
+  /* --- Navigation --- */
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 15px;
+    margin: 10px auto;
+    max-width: 90%;
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .navtext {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* --- FortyNinety Text --- */
+  .FortyNinety {
+    display: none; 
+  }
+
+  /* --- Profile Picture --- */
+  .picture {
+    position: static;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .profile-picture {
+    width: 120px;
+    height: 120px;
+  }
+
+  /* --- Header --- */
+  header h1 {
+    margin-top: 200px;
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  /* --- Main Layout Sections --- */
+  .Group1,
+  .Group2{
+    flex-direction: column;
+    margin: 20px;
+    gap: 20px;
+  }
+
+  .introduction,
+  .hobbyandskill,
+  .Experience,
+  .Education {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 30px;
+  }
+
+  .skill2column{
+    font-size: 12px;
+  }
+  /* --- Section Headings --- */
+  .divh1{
+    margin-top: 300px;
+    font-size: 22px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .nameofeducationbox{
+    font-size: 20px;
+  }
+
+  /* --- Info Rows --- */
+  .info-row {
+    gap: 5px;
+    font-size: 10px;
+  }
+
+  .pSkills,
+  .pinhobby{
+    font-size: 14px;
+  }
+
+  .con{
+    font-size: 12px;
+  }
+
+  #introduction{scroll-margin-top: 260px;}
+  #Portfolio{scroll-margin-top: 250px;}
+  #Education{scroll-margin-top: 270px;}
+  #Experience{scroll-margin-top: 270px;}
+  #skillshobby{scroll-margin-top: 300px;}
+}   
